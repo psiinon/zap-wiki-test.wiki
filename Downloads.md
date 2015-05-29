@@ -42,7 +42,7 @@ There are 2 Docker images available:<br>
 <ul><li><a href='https://registry.hub.docker.com/u/owasp/zap2docker-stable/'>zap2docker-stable</a> : the 2.3.1 release<br>
 </li><li><a href='https://registry.hub.docker.com/u/owasp/zap2docker-weekly/'>zap2docker-weekly</a> : the latest weekly release</li></ul>
 
-See <a href='Docker.md'>Docker</a> for more details.<br>
+See <a href='Docker'>Docker</a> for more details.<br>
 <br>
 <h3>Homebrew Cask</h3>
 On Mac OS X you can also install ZAP using <a href='http://caskroom.io/'>Homebrew Cask</a>:<br>
