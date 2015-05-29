@@ -1,6 +1,0 @@
-= What are the command line options? =
-
-See HelpCmdline
-
-----
-[FAQtoplevel Back to the FAQ]

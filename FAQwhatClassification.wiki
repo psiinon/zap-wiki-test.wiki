@@ -1,9 +1,0 @@
-= What vulnerability classifications are supported? =
-
-ZAP includes the following classifications for all of the vulnerabilities it finds wherever possible:
-
-  * [http://projects.webappsec.org/Threat-Classification WASC Threat Classification]
-  * [http://cwe.mitre.org/data/index.html MITRE's Common Weakness Enumeration]
-
-----
-[FAQtoplevel Back to the FAQ]
