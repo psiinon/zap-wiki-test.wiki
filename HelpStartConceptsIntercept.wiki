@@ -1,0 +1,13 @@
+#labels UserGuide-ZAP-v2.4.0
+=Intercepting Proxy=
+
+ZAP is an Intercepting Proxy. It allows you to see all of the requests you make to a web app and all 
+of the responses you receive from it.<br>Amongst other things this allows you to see AJAX calls that may 
+not otherwise be obvious. 
+
+You can also set [HelpStartConceptsBreakpoints break points] which allow you to change the requests and responses on the fly. 
+==See also==
+<table>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+<tr><td></td><td>[HelpStartConceptsConcepts Features]</td><td>provided by ZAP</td></tr>
+</table>

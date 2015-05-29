@@ -1,0 +1,74 @@
+#labels UserGuide-ZAP-v2.4.0
+=Top Level Toolbar=
+
+This toolbar provides a set of controls for commonly used functionality. 
+==Mode pulldown==
+This allows you to change the current [HelpStartConceptsModes mode]. 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/171.png  New Session==
+This button is the same as the [HelpUiTlmenuFile File menu] 'New Session' menu item. 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/047.png  Open Session==
+This button is the same as the [HelpUiTlmenuFile File menu] 'Open Session' menu item. 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/096.png  Persist Session...==
+This button is the same as the [HelpUiTlmenuFile File menu] 'Persist Session...' menu item. 
+== https://zaproxy.googlecode.com/svn/wiki/images/fugue/camera.png  Snapshot Session==
+This button is the same as the [HelpUiTlmenuFile File menu] 'Snapshot Session' menu item. 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/024.png  Session Properties...==
+This button is the same as the [HelpUiTlmenuFile File menu] 'Properties...' menu item. 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/041.png  Options...==
+This button is the same as the [HelpUiTlmenuTools Tools menu] 'Options...' menu item. 
+== https://zaproxy.googlecode.com/svn/wiki/images/fugue/ui-tab-show.png  Show all tabs==
+This button reveals all of the hidden tabs. 
+== https://zaproxy.googlecode.com/svn/wiki/images/fugue/ui-tab-hide.png  Hide unpinned tabs==
+This button hides all of the tabs that are 'unpinned'. Tabs can be pinned and unpinned via the small 
+'pin' icon that is shown when the tab is selected. 
+== https://zaproxy.googlecode.com/svn/wiki/images/ui_tab_text.png  Show tab names and icons==
+This button toggles the displaying of the tab names. 
+== https://zaproxy.googlecode.com/svn/wiki/images/expand_sites.png  Expand Sites Tab==
+This changes the display so that the 'tree' window containing the Sites tab extends for the full length 
+of the left hand side.<br>This will reduce the amount of space available to the 'information' window. 
+== https://zaproxy.googlecode.com/svn/wiki/images/expand_info.png  Expand Information Tabs==
+This changes the display so that the 'information' window extends for the full length of the bottom.<br>This 
+will reduce the amount of space available to the 'tree' window. 
+== https://zaproxy.googlecode.com/svn/wiki/images/expand_full.png  Expand Full==
+This changes the display so that the selected tab takes up the full screen.<br>This is useful when using 
+ZAP on small screens. 
+== https://zaproxy.googlecode.com/svn/wiki/images/layout_tabbed.png  Request and Response tabs side by side==
+This changes the display so that the request and response tabs are side by side.<br>This increases the information 
+that can be displayed but means you cannot see both the request and response at the same time. 
+== https://zaproxy.googlecode.com/svn/wiki/images/layout_vertical_split.png  Request shown above Response==
+This changes the display so that the request panel is shown above the response panel.<br>This decreases the 
+information that can be displayed but means you can see both the request and response at the same time. 
+== https://zaproxy.googlecode.com/svn/wiki/images/layout_horizontal_split.png  Request and Response panels side by side==
+This changes the display so that the request panel is shown to the left of the response panel.<br>This decreases 
+the information that can be displayed but means you can see both the request and response at the same 
+time. 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/152.png / https://zaproxy.googlecode.com/svn/wiki/images/16/151.png  Set / Unset break on all requests and responses==
+This sets and unsets a 'global' [HelpStartConceptsBreakpoints break point] that will trap and display the next request or response in the [HelpUiTabsBreak Break tab].<br>You can then change any part of the request or response that you want to and send it to the target application by pressing either of the 'Step' or 'Continue' buttons.<br>Alternatively you can press the 'Drop' button to dispose of the request or response.<br>You can switch between a single 'combined' break button and separates ones for requests and responses via the [HelpUiDialogsOptionsBreakpoints Options breakpoints screen] 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/105.png / https://zaproxy.googlecode.com/svn/wiki/images/16/105r.png  Set / Unset break on all requests==
+This sets and unsets a 'global' [HelpStartConceptsBreakpoints break point] that will trap and display the next request in the [HelpUiTabsBreak Break tab].<br>You can then change any part of the request that you want to and send it to the target application by pressing either of the 'Step' or 'Continue' buttons.<br>Alternatively you can press the 'Drop' button to dispose of the request.<br>You can switch between a single 'combined' break button and separates ones for requests and responses via the [HelpUiDialogsOptionsBreakpoints Options breakpoints screen] 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/106.png / https://zaproxy.googlecode.com/svn/wiki/images/16/106r.png  Set / Unset break on all responses==
+This sets and unsets a 'global' [HelpStartConceptsBreakpoints break point] that will trap and display the next response in the [HelpUiTabsBreak Break tab].<br>You can then change any part of the response that you want to and send it to your browser by pressing either of the 'Step' or 'Continue' buttons.<br>Alternatively you can press the 'Drop' button to dispose of the request.<br>You can switch between a single 'combined' break button and separates ones for requests and responses via the [HelpUiDialogsOptionsBreakpoints Options breakpoints screen] 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/143.png  Step==
+This allows the trapped request or response to continue to the application or your browser with any changes 
+that you have made to it.<br>The 'global' [HelpStartConceptsBreakpoints break point] will remain set so that the next request or response will also be caught.<br>This button is only enabled when a request or response is trapped. 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/131.png  Continue==
+The 'global' [HelpStartConceptsBreakpoints break point] will be unset so that subsequent requests and responses will no longer be caught by ZAP unless you have set break points on specific URLs.<br>This button is only enabled when a request or response is trapped. 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/150.png  Drop==
+This drops the trapped request or response so that it is not passed on to the application or your browser.<br>This 
+button is only enabled when a request or response is trapped. 
+== https://zaproxy.googlecode.com/svn/wiki/images/16/break_add.png  Add a custom HTTP break point==
+This displays the [HelpUiDialogsAddbreak Add break point] dialog which allows you to specify the criteria for a [HelpStartConceptsBreakpoints break point]. 
+== https://zaproxy.googlecode.com/svn/wiki/images/fugue/block.png  Manage Add-ons==
+This shows the [HelpUiDialogsManageaddons Manage Add-ons] dialog which allows you to discover, install and update add-ons from the online marketplace.<br>It also allows you to uninstall add-ons. 
+== https://zaproxy.googlecode.com/svn/wiki/images/fugue/forcedUserOff.png / https://zaproxy.googlecode.com/svn/wiki/images/fugue/forcedUserOn.png  Force User Mode On / Off==
+This switches forced user mode on and off.<br>The button is only enabled when you have defined a forced user 
+for at least one [HelpStartConceptsContexts context], which can be done via the [HelpUiDialogsSessionContexts Session Contexts] dialog. 
+
+Note that [HelpStartConceptsAddons add-ons] can add additional buttons. 
+==See also==
+[HelpUiOverview The user interface overview]<br>
+<table>
+<tr><td></td><td>[HelpStartStart Getting Started]</td><td>for details of how to start using ZAP</td></tr>
+<tr><td></td><td>[HelpUiDialogsDialogs Dialogs]</td><td>for details of the dialogs or popups </td></tr>
+<tr><td></td><td>[HelpIntro Introduction]</td><td>the introduction to ZAP</td></tr>
+</table>

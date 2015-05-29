@@ -1,0 +1,12 @@
+= API Client Generation =
+
+The ZAP API clients are created via code generation - this makes them much easier to maintain.
+
+The current generators are:
+  * [http://code.google.com/p/zaproxy/source/browse/trunk/src/org/zaproxy/zap/extension/api/WikiAPIGenerator.java WikiAPIGenerator.java] Which generates the wiki at: ApiGen_Index
+  * [http://code.google.com/p/zaproxy/source/browse/trunk/src/org/zaproxy/zap/extension/api/JavaAPIGenerator.java JavaAPIGenerator.java] Java client
+  * [http://code.google.com/p/zaproxy/source/browse/trunk/src/org/zaproxy/zap/extension/api/PythonAPIGenerator.java PythonAPIGenerator.java] Python client
+  
+Adding new generators is not _too_ hard - the main task is creating a working template for one of the API calls and then ripping off one of the existing generators.
+
+Please get in touch via the [http://groups.google.com/group/zaproxy-develop dev group] if you'd like to work on a new one.

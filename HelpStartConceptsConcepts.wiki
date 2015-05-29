@@ -1,0 +1,29 @@
+#labels UserGuide-ZAP-v2.4.0
+=Features=
+ZAP provides the following features: 
+<table>
+<tr><td></td><td>[HelpStartConceptsAscan Active Scan]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsAddons Add-ons]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsAlerts Alerts]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsAnticsrf Anti CSRF Tokens]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsApi API]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsAuthentication Authentication]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsBreakpoints Break Points]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsContexts Contexts]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsFilters Filters]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsHttpsessions Http Sessions]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsIntercept Intercepting Proxy]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsModes Modes]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsNotes Notes]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsPscan Passive Scan]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsScanpolicy Scan Policy]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsScope Scope]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsSessionManagement Session Management]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsSpider Spider]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsTags Tags]</td><td></td></tr>
+<tr><td></td><td>[HelpStartConceptsUsers Users]</td><td></td></tr>
+</table>
+==See also==
+<table>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+</table>

@@ -1,0 +1,32 @@
+#labels UserGuide-ZAP-v2.4.0
+=Options dialog=
+The Options dialog allows you to configure ZAP.<br>It include the following screens: 
+<table>
+<tr><td></td><td>[HelpUiDialogsOptionsAscan Active Scan]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsAscaninput Active Scan Input Vectors]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsAnticsrf Anti CSRF Tokens]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsApi API]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsBreakpoints Breakpoints]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsCertificate Certificate]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsCheckforupdates Check for Updates]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsConnection Connection]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsDatabase Database]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsView Display]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsDynsslcert Dynamic SSL Certificate]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsKeyboard Keyboard]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsLocalproxy Local Proxy]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsPscanrules Passive Scan Rules]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsPscan Passive Scan Tags]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsScript Scripts]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsSearch Search]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsSpider Spider]</td><td></td></tr>
+</table>
+==Accessed via==
+<table>
+<tr><td></td><td>[HelpUiTlmenuTools Top level Tools menu]</td><td>'Options ...' menu item</td></tr>
+</table>
+==See also==
+<table>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+<tr><td></td><td>[HelpUiDialogsDialogs Dialogs]</td><td>for details of the dialogs or popups </td></tr>
+</table>

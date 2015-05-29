@@ -1,0 +1,33 @@
+= Sponsors and Supporters =
+
+We have just started listing ZAP organizational sponsors and supporters on this page.
+
+Please get in touch for your organization to be added to either of these lists.
+
+== Sponsors ==
+
+Sponsors are organizations that actively contribute - either financially or by encouraging/allowing their people to work on ZAP.
+
+  * [http://www.owasp.org OWASP]
+  * [http://www.mozilla.org Mozilla]
+  * [http://www.sage.co.uk Sage]
+  * [http://www.microsoft.com Microsoft]
+  * [http://www.hacktics.com/ Hacktics, Ernst & Young]
+  * [http://www.taddong.com/ Taddong]
+  * [http://www.denimgroup.com Denim Group]
+  * [http://secureideas.net SecureIdeas]
+  * [http://utilisec.com UtiliSec]
+  * [http://www.toolswatch.org/ ToolsWatch]
+  * [http://www.encription.co.uk/ encription]
+
+_More expected soon_
+
+== Supporters ==
+
+Supporters are organizations which use ZAP.
+
+  * [http://www.rackspace.com/ Rackspace]
+  * [https://www.aspectsecurity.com/ Aspect Security]
+  * [http://pti.kpi.ua/ PTI NTUU "KPI"]
+
+_Get in touch to add your organization here_

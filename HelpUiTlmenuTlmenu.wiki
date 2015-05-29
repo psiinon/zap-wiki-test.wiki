@@ -1,0 +1,18 @@
+#labels UserGuide-ZAP-v2.4.0
+=Top Level Menu=
+By default the following top level menu items will be present:<br>
+<table>
+<tr><td></td><td>[HelpUiTlmenuFile File menu] </td><td>This handles the current session</td></tr>
+<tr><td></td><td>[HelpUiTlmenuEdit Edit menu] </td><td>This handles searching for strings and managing session tracking.</td></tr>
+<tr><td></td><td>[HelpUiTlmenuView View menu] </td><td>This handles the display options</td></tr>
+<tr><td></td><td>[HelpUiTlmenuAnalysis Analysis menu] </td><td>This handles spidering and automated scanning</td></tr>
+<tr><td></td><td>[HelpUiTlmenuReport Report menu] </td><td>This handles the reports</td></tr>
+<tr><td></td><td>[HelpUiTlmenuTools Tools menu] </td><td>This handles the tools and general options</td></tr>
+<tr><td></td><td>[HelpUiTlmenuOnline Online menu] </td><td>This gives access to a set of online resources</td></tr>
+<tr><td></td><td>[HelpUiTlmenuHelp Help menu] </td><td>This gives access to the 'about' dialog and this help file</td></tr>
+</table>
+<br>Note that [HelpStartConceptsAddons add-ons] can add additional menu items. 
+==See also==
+<table>
+<tr><td></td><td>[HelpUiOverview The user interface overview] </td><td></td></tr>
+</table>

@@ -1,0 +1,29 @@
+#labels UserGuide-ZAP-v2.4.0
+=Active Scan=
+
+Active scanning attempts to find potential vulnerabilities by using known attacks against the selected 
+targets. 
+
+Active scanning is an attack on those targets. <br>You should NOT use it on web applications that you do 
+not own. 
+
+It should be noted that active scanning can only find certain types of vulnerabilities.<br>Logical vulnerabilities, 
+such as broken access control, will not be found by any active or automated vulnerability scanning.<br>Manual 
+penetration testing should always be performed in addition to active scanning to find all types of vulnerabilities. 
+
+
+Active scanning is configured using the [HelpUiDialogsOptionsAscan Options Active Scan screen].<br>The rules that run are configured via [HelpStartConceptsScanpolicy Scan Policies] - you can have as many of these as you like. 
+==Accessed via==
+<table>
+<tr><td></td><td>[HelpUiTabsAscan Active Scan tab]</td><td>'New Scan' button</td></tr>
+<tr><td></td><td>[HelpUiTabsSites Sites tab]</td><td>'Attack/Active Scan...' right click menu item</td></tr>
+<tr><td></td><td>[HelpUiTabsHistory History tab]</td><td>'Attack/Active Scan...' right click menu item</td></tr>
+</table>
+==See also==
+<table>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+<tr><td></td><td>[HelpStartConceptsConcepts Features]</td><td>provided by ZAP</td></tr>
+<tr><td></td><td>[HelpStartConceptsPscan Passive scanning]</td><td></td></tr>
+<tr><td></td><td>[HelpUiDialogsScanpolicymgr Scan Policy Manager Dialog]</td><td>which allows you to manage the scan policies</td></tr>
+<tr><td></td><td>[HelpStartChecks Scanner Rules]</td><td>supported by default</td></tr>
+</table>

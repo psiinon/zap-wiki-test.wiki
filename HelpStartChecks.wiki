@@ -1,0 +1,14 @@
+#labels UserGuide-ZAP-v2.4.0
+=Scanner Rules=
+
+ZAP supports both [HelpStartConceptsAscan active] and [HelpStartConceptsPscan passive] scanning rules. 
+
+All rules are contained in [HelpStartConceptsAddons add-ons] so that they can be updated quickly and easily.<br>By default ZAP ships with just the 'Release' quality rules, but you can install 'Beta' and 'Alpha' quality rules via the [HelpUiDialogsManageaddons Manage Add-ons dialog]. 
+
+[HelpStartConceptsScanpolicy Scan Policies] define which rules run and how they run.<br>You can have as many scan policies as you like to cover different situations. 
+
+To manage scan policies open the [HelpUiDialogsScanpolicymgr Scan Policy Manager dialog] 
+==See also==
+<table>
+<tr><td></td><td>[HelpIntro Introduction]</td><td>the introduction to ZAP</td></tr>
+</table>

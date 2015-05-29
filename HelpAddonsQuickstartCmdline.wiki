@@ -1,0 +1,17 @@
+#labels UserGuide-Quickstart-v15
+=Command Line=
+Quick Start add-on supports the following command line options: 
+<table>
+<tr><td></td><td>-quickurl</td><td>Specifies the URL of the target application that will be attacked.</td></tr>
+<tr><td></td><td>-quickout</td><td>Specifies the file to write the XML report to. If not set in 'inline' and daemon modes the report is 
+written to default output stream.</td></tr>
+</table>
+<br>
+
+Examples: 
+ * Start ZAP in 'inline' mode, attack the target application http://example.com/ and write the report to default output stream: <pre>-cmd -quickurl http://example.com/</pre>
+ * Start ZAP with UI, attack the target application http://example.com/ and save the report to a file: <pre>-quickurl http://example.com/ -quickout /path/to/report.xml</pre>
+==See also==
+<table>
+<tr><td></td><td>[HelpAddonsQuickstartQuickstart Quick Start]</td><td>the introduction to Quick Start</td></tr>
+</table>

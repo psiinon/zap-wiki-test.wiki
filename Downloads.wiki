@@ -1,0 +1,75 @@
+= Downloads =
+
+Not sure how to start using ZAP? Read the [http://sourceforge.net/projects/zaproxy/files/docs/ZAPGettingStartedGuide.pdf/download Getting Started Guide] (pdf download link).
+
+You can check the file hashes of any of the downloads via Sourceforge: https://sourceforge.net/projects/zaproxy/files/
+
+=== ZAP 2.4.0 Standard ===
+
+<table width="80%">
+<tr>
+<td width="5%"></td><td width="30%">Windows</td><td width="15%">2015-04-15</td><td width="15%">73.3 MB</td><td>[http://sourceforge.net/projects/zaproxy/files/2.4.0/ZAP_2.4.0_Windows.exe/download Download now]</td>
+</tr>
+<tr>
+<td width="5%"></td><td width="30%">Linux / cross platform</td><td width="15%">2015-04-15</td><td width="15%">79.5 MB</td><td>[http://sourceforge.net/projects/zaproxy/files/2.4.0/ZAP_2.4.0_Linux.tar.gz/download Download now]</td>
+</tr>
+<tr>
+<td width="5%"></td><td width="30%">Mac OS/X</td><td width="15%">2015-04-15</td><td width="15%">117.8 MB</td><td>[http://sourceforge.net/projects/zaproxy/files/2.4.0/ZAP_2.4.0_Mac_OS_X.dmg/download Download now]</td>
+</tr>
+</table>
+
+_This contains the core set of functionality, and you can add more functionality at any time via the ZAP Marketplace.<br>
+The Windows and Linux versions require Java 7 to run.<br>
+The Mac OS version includes Java 7 - you can use the 'Linux / cross platform' version if you do not want to download this._<br>
+For more information about this release see the [http://code.google.com/p/zaproxy/wiki/HelpReleases2_4_0 release notes].
+
+=== ZAP 2.4.0 Core ===
+
+<table width="80%">
+<tr>
+<td width="5%"></td><td width="30%">Cross platform</td><td width="15%">2015-04-15</td><td width="15%">42.4 MB</td><td>[http://sourceforge.net/projects/zaproxy/files/2.4.0/ZAP_2.4.0_Core.tar.gz/download Download now]</td>
+</tr>
+</table>
+
+_This contains the minimal set of functionality to get you started and is ideal for people new to ZAP.<br>
+You can add more functionality at any time via the ZAP Marketplace.<br>
+It is cross platform (Windows, Linux and Mac OS X) but does not include any installers.<br>
+It requires Java 7 to run
+
+=== Docker ===
+
+There are 2 Docker images available:
+  * [https://registry.hub.docker.com/u/owasp/zap2docker-stable/ zap2docker-stable] : the 2.3.1 release
+  * [https://registry.hub.docker.com/u/owasp/zap2docker-weekly/ zap2docker-weekly] : the latest weekly release
+
+See [Docker] for more details.
+
+=== Homebrew Cask ===
+On Mac OS X you can also install ZAP using [http://caskroom.io/ Homebrew Cask]:
+{{{
+brew cask install owasp-zap
+}}}
+
+=== ZAP Weekly ===
+
+<table width="80%">
+<tr>
+<td width="5%"></td><td width="30%">Weekly - cross platform</td><td width="15%">2015-05-11</td><td width="15%">90.2 MB</td><td>[http://sourceforge.net/projects/zaproxy/files/weekly/ZAP_WEEKLY_D-2015-05-11.zip/download Download now]</td>
+</tr>
+</table>
+
+_We generate weekly releases of ZAP from the trunk, typically every Monday.<br>
+These are just intended for people who want to use all of the features we've added since the last 'full' release but dont want the hassle of building ZAP from the source code.<br>
+While we endeavor to ensure that weekly releases are robust, things may be broken or only partially implemented.<br>
+It is cross platform (Windows, Linux and Mac OS but does not include any installers.
+It requires Java 7 to run_<br>
+
+=== ZAP Workspace ===
+
+<table width="80%">
+<tr>
+<td width="5%"></td><td width="30%">Workspace - cross platform</td><td width="15%">2014-08-18</td><td width="15%">1.1 GB</td><td>[http://sourceforge.net/projects/zaproxy/files/workspace/workspace-zap.zip/download Download now]</td>
+</tr>
+</table>
+
+_An Eclipse workspace containing all of the ZAP projects including source code_<br>

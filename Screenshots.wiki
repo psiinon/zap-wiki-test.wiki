@@ -1,0 +1,11 @@
+#labels Featured
+= Screenshots =
+
+[http://code.google.com/p/zaproxy/wiki/ScreenshotAlerts http://zaproxy.googlecode.com/svn/wiki/images/zap1-3alertshelp-sm.jpg]
+<p>
+[http://code.google.com/p/zaproxy/wiki/ScreenshotHelp http://zaproxy.googlecode.com/svn/wiki/images/zap1-3fuzz-sm.jpg]
+<p>
+<p>
+[http://code.google.com/p/zaproxy/wiki/ScreenshotHistory http://zaproxy.googlecode.com/svn/wiki/images/zap1-3historyfilter-sm.jpg]
+<p>
+[http://code.google.com/p/zaproxy/wiki/ScreenshotSearch http://zaproxy.googlecode.com/svn/wiki/images/zap1-3search-sm.jpg]

@@ -1,0 +1,14 @@
+#labels UserGuide-ZAP-v2.4.0
+=Anti CSRF Tokens=
+
+Anti CSRF tokens are (pseudo) random parameters used to protect against Cross Site Request Forgery (CSRF) 
+attacks.<br>However they also make a penetration testers job harder, especially if the tokens are regenerated 
+every time a form is requested.<br>
+
+ZAP detects anti CSRF tokens purely by attribute names - the list of attribute names considered to be 
+anti CSRF tokens is configured using the [HelpUiDialogsOptionsAnticsrf Options Anti CSRF screen].<br>When ZAP detects these tokens it records the token value and which URL generated the token.<br>Other scanners, like [HelpStartConceptsAscan active scanner], have options which cause ZAP to automatically regenerate the tokens when required. 
+==See also==
+<table>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+<tr><td></td><td>[HelpStartConceptsConcepts Features]</td><td>provided by ZAP</td></tr>
+</table>

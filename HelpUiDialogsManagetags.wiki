@@ -1,0 +1,13 @@
+#labels UserGuide-ZAP-v2.4.0
+=Manage Tags dialog=
+
+This allows you to manage the [HelpStartConceptsTags tags] associated with a request. 
+==Accessed via==
+<table>
+<tr><td></td><td>[HelpUiTabsHistory History tab]</td><td>'Manage Tags...' right click menu item</td></tr>
+</table>
+==See also==
+<table>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+<tr><td></td><td>[HelpUiDialogsDialogs Dialogs]</td><td>for details of the dialogs or popups </td></tr>
+</table>

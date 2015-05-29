@@ -1,0 +1,24 @@
+= Security Distributions =
+
+The following security distributions are known to include ZAP:
+  * [http://sourceforge.net/projects/samurai/ Samurai] from version 0.9
+  * [http://www.backtrack-linux.org/ Backtrack]
+  * [http://www.kali.org/ Kali] (successor to Backtrack) Includes ZAP in its list of Top 10 Security Tools :D
+  * [http://hacking-lab.com/Remote_Sec_Lab/livecd.html Hacking-Lab Remote LiveCD] from version 5.35
+  * [http://www.backbox.org/ BackBox Linux] from version 1.05
+  * [http://sourceforge.net/projects/websecuritydojo/ Web Security Dojo] from version 1.2
+  * [http://www.blackbuntu.com/ Blackbuntu] from version 0.3
+  * [http://hackarmoury.com/ HackArmoury]
+  * [http://atamer.anantshri.info/ Android Tamer] - ZAP is the default proxy :)
+  * [http://code.google.com/p/pentoo/ Pentoo] - ZAP provided by default
+  * [http://ronin-linux.org/index.html RŌNIN]
+  * [https://santoku-linux.com/ Santoku]
+  * [https://www.owasp.org/index.php/OWASP_Mantra_OS OWASP Mantra OS]
+  * [http://www.stebb.org/index.html STeBB] Security Testing Browser Bundle
+  * [https://www.owasp.org/index.php/OWASP_Droid_Fusion OWASP Droid Fusion]
+  * [http://blackarch.org/index.html BlackArch]
+
+And requests have been made to include it in the following security distributions:
+  * [http://appseclive.org/ OWASP Live CD] : [http://appseclive.org/content/zed-attack-proxy request accepted]
+  * [http://netinfinity.org/ NodeZero] : request accepted
+  * [http://www.matriux.com/ Matriux] : request accepted

@@ -1,0 +1,22 @@
+#labels UserGuide-ZAP-v2.4.0
+=Modes=
+
+The ZAP UI has a 'mode' which can be: 
+ * Safe - no potentially dangerous operations permitted
+ * Protected - you can only perform (potentially) dangerous actions on URLs in the [HelpStartConceptsScope Scope]
+ * Standard - as in previous releases, you can do anything
+ * ATTACK - new nodes that are in [HelpStartConceptsScope Scope] are [HelpStartConceptsAscan actively scanned] as soon as they are discovered
+It is recommended that you use the Protected mode to ensure that you only attack sites that you mean 
+to.<br><br>The mode can be changed via the [HelpUiTltoolbar toolbar] and is persisted between sessions.<br>It does not apply to the API.<br><br>Examples of the things that will not be possible in either Safe mode or in Protected mode when not acting on URLs in the Scope: 
+ * Spidering
+ * Active Scanning
+ * Fuzzing
+ * Force Browsing
+ * Breaking (intercepting)
+ * Resending requests
+You can define the [HelpStartConceptsScanpolicy Scan Policy] to be used for the Attack mode the [HelpUiDialogsOptionsAscan Options Active Scan screen].<br>
+==See also==
+<table>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+<tr><td></td><td>[HelpStartConceptsConcepts Features]</td><td>provided by ZAP</td></tr>
+</table>

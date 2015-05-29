@@ -1,0 +1,11 @@
+= Security Regression Tests =
+
+ZAP can be used to convert regression tests which drive a browser (e.g. using tools like Selenium) into security regression tests. 
+
+<wiki:video url="http://www.youtube.com/watch?v=ZWSLFHpg1So"/>
+
+More details are also included in these pages:
+  * [RegTestsDemo Demo Setup] - setting up a working demo
+  * [ApiDetails API Details] - more information about the API
+
+And if you're using a Microsoft stack then be sure to check out [http://www.codeproject.com/Articles/708129/Automated-penetration-testing-in-the-Microsoft-sta this article] by Gustavo.

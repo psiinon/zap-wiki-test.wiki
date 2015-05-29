@@ -1,0 +1,67 @@
+#labels Featured
+= Tutorial Videos =
+
+This is a set of [http://www.youtube.com/playlist?list=PLEBitBW-Hlsv8cEIUntAO8st2UGhmrjUB&feature=view_all tutorial videos] that we are working on.
+
+Also have a look at the [ZAP4QA ZAP 4 QA videos] which are an ongoing series of videos teaching ZAP to Mozilla QA people.
+
+More tutorial videos are [VideoTutorials planned].
+
+For other videos (eg from conferences) please see: [VideosOther Other Videos]
+
+
+<table>
+<tr>
+<td>
+=== Overview ===
+<wiki:video url="http://www.youtube.com/watch?v=eH0RBI0nmww"/>
+</td>
+<td>
+=== Overview of Version 2.4.0 ===
+<wiki:video url="http://www.youtube.com/watch?v=TyhaA3DJ5oM"/>
+</td>
+</tr>
+
+<tr>
+<td>
+=== Initial Setup Guide ===
+<wiki:video url="http://www.youtube.com/watch?v=Xp_PBH7wjiw"/>
+</td>
+<td>
+=== [http://code.google.com/p/zaproxy/wiki/SecRegTests Using ZAP for security testing in Development and QA] ===
+<wiki:video url="http://www.youtube.com/watch?v=ZWSLFHpg1So"/>
+</td>
+</tr>
+
+<tr>
+<td>
+=== A1: Injection ===
+<wiki:video url="http://www.youtube.com/watch?v=dqKGGCVFTvI"/>
+</td>
+<td>
+=== ZAP and Threadfix ===
+<wiki:video url="http://www.youtube.com/watch?v=pPU2XTFyRmU"/>
+</td>
+</tr>
+
+<tr>
+<td>
+===  Tutorial - Authentication, Session and Users Management  ===
+<wiki:video url="http://www.youtube.com/watch?v=cR4gw-cPZOA"/>
+</td>
+<td>
+===  Tutorial - Ajax Spidering websites with authentication  ===
+<wiki:video url="http://www.youtube.com/watch?v=F5CyM4akOAs"/>
+</td>
+</tr>
+
+<tr>
+<td>
+=== Overview of Version 2.0.0 ===
+<wiki:video url="http://www.youtube.com/watch?v=a-lJafBdAeM"/>
+</td>
+<td>
+</td>
+</tr>
+
+</table>

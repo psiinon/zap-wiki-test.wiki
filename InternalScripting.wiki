@@ -1,0 +1,33 @@
+#summary One-sentence summary of this page.
+
+= Script Examples =
+The ScriptConsole supports any language that conforms to [http://www.jcp.org/en/jsr/detail?id=223 JSR 223].
+
+This page shows some simple example of creating a popup window in a selection of the supported languages.
+
+You can cut-and-paste these directly into the console:
+===Javascript (built in)===
+{{{
+importPackage(org.parosproxy.paros.view);
+View.getSingleton().showMessageDialog("Hello world!");
+}}}
+===[http://groovy.codehaus.org/ Groovy]===
+{{{
+org.parosproxy.paros.view.View.getSingleton().showMessageDialog("Hello world!");
+}}}
+===[http://www.jython.org/ Jython]===
+{{{
+from org.parosproxy.paros.view import View
+View.getSingleton().showMessageDialog("Hello world!")
+}}}
+===[http://jruby.org/ Jruby]===
+{{{
+require 'java'
+org.parosproxy.paros.view.View.getSingleton().showMessageDialog("Hello world!");
+}}}
+
+Links:
+  * Back: [UiStartDevelopment GUI programming]
+  * Home: [InternalDetails Internal Details]
+  * Next: [InternalDialogs Dialog Windows]
+  

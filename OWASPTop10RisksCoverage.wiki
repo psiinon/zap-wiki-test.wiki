@@ -1,0 +1,5 @@
+= ZAPping the OWASP Top 10 =
+
+For details of the ZAP components that are recommended for testing each of the [https://www.owasp.org/index.php/Category:OWASP_Top_Ten_Project OWASP Top Ten 2013] risks please see: 
+
+https://www.owasp.org/index.php/ZAPpingTheTop10

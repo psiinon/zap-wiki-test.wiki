@@ -1,0 +1,95 @@
+#labels Featured
+The OWASP Zed Attack Proxy (ZAP) is an easy to use integrated penetration testing tool for finding vulnerabilities in web applications.
+
+It is designed to be used by people with a wide range of security experience and as such is ideal for developers and functional testers who are new to penetration testing as well as being a useful addition to an experienced pen testers toolbox.
+
+[https://code.google.com/p/zaproxy/wiki/Downloads?tm=2 https://zaproxy.googlecode.com/svn/wiki/images/ZAP-Download.png]
+
+You can show your support for ZAP on Openhub:
+<wiki:gadget url="https://www.openhub.net/p/584419/widgets/project_users_logo.xml" height="65" border="0"/>
+
+----
+
+Interested in a ZAP talk or training event? See the [https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project#tab=Talks talks] page. Not one near you? Contact a [ZapEvangelists ZAP Evangelist] to arrange one!
+
+Want a very quick introduction to ZAP? See the [https://www.owasp.org/index.php/File:Owasp_zap_flyer_v2.pdf project pamphlet].
+
+For a slightly longer introduction see the [https://www.owasp.org/images/c/c8/Conference_Style_slides_for_ZAP.ppt project presentation].
+
+For video introductions to ZAP see the links on the [https://code.google.com/p/zaproxy/wiki/Videos wiki videos page].
+
+We recently asked our users for feedback about ZAP, you can see their responses (which are separate for each languages) here: [https://docs.google.com/forms/d/1lUPTYHe9CS5tropNStoRK9jVeZ7tWRywhBHDIZjE4cA/viewanalytics English], [https://docs.google.com/forms/d/1JhUdp4cxZ3qRayYWz3JHOLSP7DPdBI-zgnFzDWxbX5A/viewanalytics French], [https://docs.google.com/forms/d/1xAKE3TCOaBrmFnyAVUr6NdTd3mKvu7g_uGriOcS2Ka4/viewanalytics Spanish], [https://docs.google.com/forms/d/1qN3MlRcjQk9riIkdpfnJLkFd4cW5ALp136da08xvMaA/viewanalytics Arabic]
+
+
+----
+
+ZAP provides automated scanners as well as a set of tools that allow you to find security vulnerabilities manually. 
+
+<table>
+<tr>
+<td>
+Some of ZAP's functionality: 
+  * [HelpStartConceptsIntercept Intercepting Proxy]
+  * [HelpStartConceptsSpider Traditional] and AJAX spiders
+  * [HelpStartConceptsAscan Automated scanner]
+  * [HelpStartConceptsPscan Passive scanner]
+  * [HelpStartConceptsBruteforce Forced browsing]
+  * [HelpStartConceptsFuzz Fuzzer]
+  * [HelpUiDialogsOptionsDynsslcert Dynamic SSL certificates]
+  * [SmartCards Smartcard and Client Digital Certificates support]
+  * [HelpAddonsWebsocketIntroduction Web sockets] support
+  * [HelpAddonsScriptsScripts Support for a wide range of scripting languages]
+  * [HelpAddonsPlugnhackPlugnhack Plug-n-Hack support]
+  * Authentication and session support
+  * [HelpStartConceptsApi Powerful REST based API]
+  * Automatic updating option
+  * [https://code.google.com/p/zap-extensions/ Integrated and growing marketplace of add-ons]
+
+Some of ZAP's features: 
+  * [http://www.apache.org/licenses/LICENSE-2.0 Open source]
+  * Cross platform
+  * Easy to install (just requires java 1.7)
+  * Completely free (no paid for 'Pro' version)
+  * Ease of use a priority
+  * [HelpIntro Comprehensive help pages]
+  * Fully internationalized
+  * Translated into a dozen languages
+  * Community based, with involvement actively encouraged
+  * Under active development by an international team of volunteers
+
+It supports the following languages:
+  * English
+  * Arabic
+  * Albanian
+  * Bosnian
+  * Brazilian Portuguese
+  * Chinese
+  * Danish
+  * Filipino
+  * French
+  * German
+  * Greek
+  * Indonesian
+  * Italian
+  * Japanese
+  * Korean
+  * Persian
+  * Polish
+  * Russian
+  * Spanish
+  * Urdu
+To help translate ZAP go to https://crowdin.net/project/owasp-zap
+
+</td>
+<td>
+[https://code.google.com/p/zaproxy/wiki/ScreenshotHelp https://zaproxy.googlecode.com/svn/wiki/images/zap1-3fuzz-sm.jpg]
+
+[https://code.google.com/p/zaproxy/wiki/ScreenshotHistory https://zaproxy.googlecode.com/svn/wiki/images/zap1-3historyfilter-sm.jpg]
+</td>
+</tr>
+</table>
+
+<wiki:gadget url="https://www.ohloh.net/p/584419/widgets/project_factoids_stats.xml" height="270" width="400" border="1"/>
+
+ZAP is a fork of the well regarded [http://www.parosproxy.org/ Paros Proxy].<br>
+Details of the changes made are here: [HelpReleasesReleases Releases]

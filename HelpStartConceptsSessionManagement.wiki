@@ -1,0 +1,23 @@
+#labels UserGuide-ZAP-v2.4.0
+=Session Management=
+
+ZAP handles multiple types of session management (called *Session Management Methods*) that can be used 
+for websites / webapps. Each *[HelpStartConceptsContexts Context]* has a Session Management Method defined which dictates how sessions are kept. 
+
+So far, just a cookie based session management method has been implemented, but the system supports easy 
+addition of new methods, according to user needs.
+===Cookie-Based Session Management ===
+
+In the case of this method the session is being tracked through cookies. Currently, the session tokens 
+that are used are imported from the [HelpStartConceptsHttpsessions Http Sessions] Extension. 
+==Configured via==
+<table>
+<tr><td></td><td>[HelpUiDialogsSessionContexts#sm Session Contexts Dialog]</td><td></td></tr>
+</table>
+==See also==
+<table>
+<tr><td></td><td>[http://youtu.be/cR4gw-cPZOA Youtube tutorial]</td><td>of the Authentication, Session Management and Users Management features of ZAP `[`external link to http://youtu.be/cR4gw-cPZOA].</td></tr>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+<tr><td></td><td>[HelpStartConceptsConcepts Features]</td><td>provided by ZAP</td></tr>
+<tr><td></td><td>[HelpUiDialogsSessionContexts Session Contexts Dialog]</td><td>for an overview of the Session Properties</td></tr>
+</table>

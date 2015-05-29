@@ -1,0 +1,53 @@
+#summary Use of SwingExplorer to dive into GUI programming
+
+= GUI Programming =
+== Introduction ==
+
+Getting started with GUI programming is hard. A graphical tool, that lets you inspect the internal structure can help to understand how a user interface is composed. [http://www.swingexplorer.com SwingExplorer] can be used for such purpose.
+
+<img src="http://zaproxy.googlecode.com/svn/wiki/images/swing-explorer_application.png" width="800" />
+
+
+== Setup Run Configuration for `SwingExplorer` ==
+
+ # First, setup your desired branch or trunk of ZAP in eclipse, as described under [Building]. In this setup I did it for the websockets branch.
+ # Download `swexpl.jar` and `swag.jar` from [http://www.swingexplorer.com/?page=download SwingExplorer download page]. You have to provide your name and your e-mail address. However, the software is freeware.
+ # Place the `jar`-files into your eclipse project under a new folder named `swingexplorer`.
+ # In eclipse go to `Menu > Run > Run Configurations`:
+  # right click onto _Java Application_ and select _New_
+  # select your ZAP project if it is not already selected
+  # as _Main Class_ enter
+{{{
+org.swingexplorer.Launcher
+}}}
+  # in the `Arguments` tab enter:
+   * as _Program Argument_
+{{{
+org.zaproxy.zap.ZAP
+}}}
+   * as _VM Arguments_
+{{{
+-javaagent:../swingexplorer/swag.jar
+-Xbootclasspath/a:../swingexplorer/swag.jar
+-Dswex.mport=63812
+-Dcom.sun.management.jmxremote
+}}}
+   * as _Working directory_ select _Custom_ and enter (as you've done with the run configuration for ZAP)
+{{{
+${workspace_loc:zaproxy-websockets/bin}
+}}}
+  # in the _Classpath_ tab select _User Entries_ and press the _Add JARs_ button: select the `swexpl.jar` from your `swingexplorer` directory
+  # Finally _Apply_ the settings and _Run_ your new configuration
+
+More Screenshots to aid aboves description:
+
+<img src="http://zaproxy.googlecode.com/svn/wiki/images/swing-explorer_main.png" width="600" />
+
+<img src="http://zaproxy.googlecode.com/svn/wiki/images/swing-explorer_arguments.png" width="600" />
+
+<img src="http://zaproxy.googlecode.com/svn/wiki/images/swing-explorer_classpath.png" width="600" />
+
+
+Links:
+  * Home: [InternalDetails Internal Details]
+  * Next: [InternalScripting Script Examples]

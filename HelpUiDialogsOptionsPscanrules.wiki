@@ -1,0 +1,13 @@
+#labels UserGuide-ZAP-v2.4.0
+=Options Passive Scan Rules screen=
+
+This screen allows you to configure the [HelpStartConceptsPscan passive scan] rules.<br>
+===Threshold===
+This controls how likely ZAP is to report potential vulnerabilities.<br>If you select Low then more potential 
+issues will be raised which may increase the number of false positives.<br>If you select High then fewer 
+potential issues will be raised which may mean that some real issues are missed (false negatives). 
+==See also==
+<table>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+<tr><td></td><td>[HelpUiDialogsOptionsOptions Options dialogs]</td><td>for details of the other Options dialog screens</td></tr>
+</table>

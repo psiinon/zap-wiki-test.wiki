@@ -1,0 +1,13 @@
+= ProxyListener =
+
+The [http://code.google.com/p/zaproxy/source/browse/trunk/src/org/parosproxy/paros/core/proxy/ProxyListener.java ProxyListener] class is one of the ExtensionHooks that allows you to view and change all requests and responses.
+
+To use it you will need to create a class that implements it and then hook it in by overriding the [http://code.google.com/p/zaproxy/source/browse/trunk/src/org/parosproxy/paros/extension/Extension.java Extension] 'hook' method, eg:
+{{{
+	@Override
+	public void hook(ExtensionHook extensionHook) {
+	    extensionHook.addProxyListener(getMyProxyListener());
+	}
+}}}
+
+See the [http://code.google.com/p/zaproxy/source/browse/trunk/src/org/parosproxy/paros/core/proxy/ProxyListener.java ProxyListener] source code for details of the methods it supports.

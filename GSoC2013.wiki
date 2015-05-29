@@ -1,0 +1,13 @@
+= Google Summer of Code 2013 =
+
+There are 5 ZAP related Google Summer of Code 2013 projects!
+
+|| *Project* || *Student* || *Organization* || *Mentor* || *Co-mentor* || * Wiki* ||
+|| [https://www.owasp.org/index.php/GSoC2013_Ideas#OWASP_ZAP:_Dynamically_Configurable_actions Dynamically configurable actions] || Alessandro Secco || [http://www.google-melange.com/gsoc/org/google/gsoc2013/mozilla Mozilla] || [https://www.owasp.org/index.php/User:Simon_Bennetts Simon Bennetts] || || [http://seccoalegsoc.blogspot.it/ wiki] ||
+|| [https://www.owasp.org/index.php/GSoC2013_Ideas#OWASP_ZAP_-_SAML_2.0_Support SAML 2.0 Support] || Pulasthi Mahawithana || [http://www.google-melange.com/gsoc/org/google/gsoc2013/owasp OWASP] || Prasad Shenoy || Kevin Wall ||[https://www.owasp.org/index.php/GSoC2013_Ideas/OWASP_ZAP_SAML_Support wiki] || 
+|| [https://www.owasp.org/index.php/GSoC2013_Ideas#OWASP_ZAP:_Enhanced_HTTP_Session_Handling Enhanced HTTP Session Handling] || Cosmin Stefan || [http://www.google-melange.com/gsoc/org/google/gsoc2013/owasp OWASP] || [https://www.owasp.org/index.php/User:Guifre_Ruiz Guifre Ruiz] || [https://www.owasp.org/index.php/User:Simon_Bennetts Simon Bennetts] || [http://code.google.com/p/zaproxy/wiki/Gsoc2013_Enhancing_HTTP_Sessions wiki] ||
+|| [https://www.owasp.org/index.php/GSoC2013_Ideas#OWASP_ZAP:_Exploring_Advanced_reporting_using_BIRT Exploring Advanced Reporting using BIRT] || Rauf Butt || [http://www.google-melange.com/gsoc/org/google/gsoc2013/owasp OWASP] || Johanna Curiel || [https://www.owasp.org/index.php/User:Simon_Bennetts Simon Bennetts] ||[https://www.owasp.org/index.php/GSoC2013_Ideas/OWASP_ZAP_Exploring_Advanced_reporting_using_BIRT wiki] ||
+|| [https://www.owasp.org/index.php/GSoC2013_Ideas#OWASP_ZAP:_CMS_Scanner OWASP ZAP: CMS Scanner Extension] || Abdelhadi Azouni || [http://www.google-melange.com/gsoc/org/google/gsoc2013/owasp OWASP] || [https://www.owasp.org/index.php/User:Islam_Azeddine_Mennouchi Mennouchi Islam Azeddine] || [https://www.owasp.org/index.php/User:Simon_Bennetts Simon Bennetts] || [https://www.owasp.org/index.php/GSoC2013_Ideas/OWASP_ZAP_CMS_SCANNER wiki] ||
+
+Related links:
+  * [GSoC Google Summer of Code best practices]

@@ -1,0 +1,12 @@
+#labels UserGuide-ZAP-v2.4.0
+=The Online menu=
+This menu gives access to a set of online resources. 
+
+These links may be disabled if Java does not support opening URLs in a browser on your platform. 
+
+Note that [HelpStartConceptsAddons add-ons] can add additional menu items. 
+==See also==
+<table>
+<tr><td></td><td>[HelpUiTlmenuTlmenu The top level menu]</td><td></td></tr>
+<tr><td></td><td>[HelpUiOverview UI Overview]</td><td>for an overview of the user interface</td></tr>
+</table>
